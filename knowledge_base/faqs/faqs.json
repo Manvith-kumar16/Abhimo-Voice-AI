@@ -1,0 +1,489 @@
+{
+  "schema_version": "1.0",
+  "last_updated": "2026-12-22",
+  "faqs": [
+    {
+      "id": "faq-001",
+      "category": "company",
+      "question": "What does Abhimo Technologies do?",
+      "alternative_questions": [
+        "Tell me about Abhimo Technologies.",
+        "What kind of company is Abhimo?",
+        "What services and software do you provide?"
+      ],
+      "answer": "Abhimo Technologies Private Limited is a software product and IT solutions company based in Mangaluru, Karnataka. We specialize in software for banking, oil and gas, and cashew industries, along with IT consulting, outsourcing, data management, 24/7 technical support, and student internship programs.",
+      "source": "https://www.abhimo.com/",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-002",
+      "category": "company",
+      "question": "Where is Abhimo Technologies located?",
+      "alternative_questions": [
+        "Where is your office?",
+        "What city are you based in?",
+        "Where is Abhimo headquarters?"
+      ],
+      "answer": "Abhimo Technologies is located in Mangaluru, Karnataka, India. If you need our exact street address for a visit or courier, I recommend confirming directly with our team at support@abhimo.com or +91 78297 38999.",
+      "source": "https://www.abhimo.com/contact.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-003",
+      "category": "company",
+      "question": "Who is the founder of Abhimo Technologies?",
+      "alternative_questions": [
+        "Who leads Abhimo Technologies?",
+        "Who is the managing director of Abhimo?"
+      ],
+      "answer": "Abhimo Technologies was founded by Naveen Nayak, who serves as Founder and Managing Director and brings over two decades of experience in financial systems.",
+      "source": "https://www.abhimo.com/about.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-004",
+      "category": "company",
+      "question": "When was Abhimo Technologies founded?",
+      "alternative_questions": [
+        "How old is Abhimo Technologies?",
+        "What year did Abhimo start?"
+      ],
+      "answer": "Our official About page highlights our journey starting in 2019, with the first banking software product launched in 2020. For formal incorporation details, I can connect you with our team at support@abhimo.com.",
+      "source": "https://www.abhimo.com/about.html",
+      "verification_status": "unverified"
+    },
+    {
+      "id": "faq-005",
+      "category": "company",
+      "question": "What are Abhimo's mission and vision?",
+      "alternative_questions": [
+        "What is your company mission?",
+        "What is Abhimo's vision?"
+      ],
+      "answer": "Our mission is to empower businesses and bridge traditional banking with the digital future through secure, scalable, and innovative software solutions. Our vision is to be a leading provider of software solutions and IT services known for excellence, innovation, and customer satisfaction.",
+      "source": "https://www.abhimo.com/about.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-006",
+      "category": "company",
+      "question": "Which organizations or clients work with Abhimo Technologies?",
+      "alternative_questions": [
+        "Who are your clients?",
+        "Do you work with banks?",
+        "Can you name some of your customers?"
+      ],
+      "answer": "Our website publicly lists clients across banking, technology, education, government, and other sectors, including Union Bank of India, Nelito Systems, Artis, Achal Cashew, Nigeria Lottery Commission, Keshavendra Trust, Seema Sanghosh, and several educational institutions such as Yenepoya University and Srinivas University.",
+      "source": "https://www.abhimo.com/client.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-007",
+      "category": "company",
+      "question": "What is your official website?",
+      "alternative_questions": [
+        "Where can I find Abhimo online?",
+        "Do you have a website?"
+      ],
+      "answer": "Our official website is www.abhimo.com, where you can view our products, services, client list, internships, and contact form.",
+      "source": "https://www.abhimo.com/",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-008",
+      "category": "company",
+      "question": "Does Abhimo Technologies have a LinkedIn page?",
+      "alternative_questions": [
+        "Are you on social media?",
+        "How can I follow Abhimo Technologies?"
+      ],
+      "answer": "Yes, our official website links to our LinkedIn page for Abhimo Technologies Private Limited, along with our Facebook, Instagram, and X profiles.",
+      "source": "https://www.abhimo.com/components.js",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-009",
+      "category": "industries",
+      "question": "Which industries does Abhimo Technologies serve?",
+      "alternative_questions": [
+        "What sectors do you build software for?",
+        "Do you only serve banks?"
+      ],
+      "answer": "We primarily focus on Banking and Financial Institutions, Oil and Gas, and the Cashew Industry. We also deliver software and services for education, technology, government, and non-profit organizations.",
+      "source": "https://www.abhimo.com/",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-010",
+      "category": "industries",
+      "question": "What solutions do you provide for banks and financial institutions?",
+      "alternative_questions": [
+        "Do you make banking software?",
+        "Which products are relevant for banks?"
+      ],
+      "answer": "We build secure, scalable software for banks and financial institutions. Published products relevant to banking include our Fixed Assets Management System, IT Asset Management System, Reconciliation Software System, Document Management System, Circular Management System, and Synthetic Monitoring System.",
+      "source": "https://www.abhimo.com/products.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-011",
+      "category": "industries",
+      "question": "Do you offer software for the cashew industry?",
+      "alternative_questions": [
+        "What do you build for cashew businesses?",
+        "Can your software help manage cashew processing?"
+      ],
+      "answer": "Yes, we provide purpose-built, cloud-ready digital tools for the cashew industry to help businesses manage processing, inventory, and automation.",
+      "source": "https://www.abhimo.com/",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-012",
+      "category": "industries",
+      "question": "Do you provide software for oil and gas businesses?",
+      "alternative_questions": [
+        "What oil and gas solutions does Abhimo offer?"
+      ],
+      "answer": "Yes, we provide tailored software solutions to streamline operations, reporting, and day-to-day management for oil and gas businesses, backed by 24/7 support.",
+      "source": "https://www.abhimo.com/",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-013",
+      "category": "products",
+      "question": "What software products does Abhimo Technologies offer?",
+      "alternative_questions": [
+        "Can you list your products?",
+        "What is in Abhimo's software suite?"
+      ],
+      "answer": "We list nine software products: Document Management System, Synthetic Monitoring System, Fixed Assets Management System, Human Resource Management System, Reconciliation Software System, Online Exam Software System, Content Management System, Circular Management System, and IT Asset Management System.",
+      "source": "https://www.abhimo.com/products.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-014",
+      "category": "products",
+      "question": "What is the Fixed Assets Management System?",
+      "alternative_questions": [
+        "Tell me about your fixed asset software.",
+        "How does FAMS work?",
+        "Do you have a fixed asset management solution?"
+      ],
+      "answer": "Our Fixed Assets Management System supports the complete asset lifecycle from procurement to final disposal, with a full audit trail and reporting.",
+      "source": "https://www.abhimo.com/products.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-015",
+      "category": "products",
+      "question": "Does your Fixed Assets Management System support specific depreciation methods like SLM or WDV?",
+      "alternative_questions": [
+        "How does it calculate asset depreciation?",
+        "Is depreciation compliant with RBI or Companies Act?"
+      ],
+      "answer": "I don't have verified details on the specific depreciation methods or regulatory templates supported by the system. I'd be happy to connect you with our product team at support@abhimo.com or +91 78297 38999 for technical confirmation.",
+      "source": "unverified",
+      "verification_status": "unverified"
+    },
+    {
+      "id": "faq-016",
+      "category": "products",
+      "question": "Does your asset or inventory software support barcode, QR code, or RFID tagging?",
+      "alternative_questions": [
+        "Can we scan assets with QR codes?",
+        "Do you offer physical verification with barcodes?"
+      ],
+      "answer": "I don't have verified documentation on barcode, QR code, or RFID support right now. Our team can confirm those capabilities directly if you reach out to support@abhimo.com or +91 78297 38999.",
+      "source": "unverified",
+      "verification_status": "unverified"
+    },
+    {
+      "id": "faq-017",
+      "category": "products",
+      "question": "Do you have a dedicated Inventory Management System for banks?",
+      "alternative_questions": [
+        "Tell me about your banking inventory software.",
+        "Can banks track stationery and stock with Abhimo?"
+      ],
+      "answer": "Our website highlights the Fixed Assets Management System and IT Asset Management System for asset tracking, and mentions inventory tools under our cashew industry software. For exact banking inventory module names and capabilities, please let me connect you with our team at support@abhimo.com or +91 78297 38999.",
+      "source": "unverified",
+      "verification_status": "unverified"
+    },
+    {
+      "id": "faq-018",
+      "category": "products",
+      "question": "What is the IT Asset Management System?",
+      "alternative_questions": [
+        "Do you have an ITAM product?",
+        "Can you track computers and IT hardware?"
+      ],
+      "answer": "Our IT Asset Management System tracks and manages IT assets across an organization to support efficient, cost-effective, and compliant operations.",
+      "source": "https://www.abhimo.com/products.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-019",
+      "category": "products",
+      "question": "What does the Reconciliation Software System do?",
+      "alternative_questions": [
+        "Do you offer financial reconciliation software?",
+        "Tell me about your payment reconciliation tool."
+      ],
+      "answer": "Our Reconciliation Software System automates payment processing and financial reconciliation to help maintain accurate records and eliminate manual discrepancies.",
+      "source": "https://www.abhimo.com/products.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-020",
+      "category": "products",
+      "question": "What is the Document Management System?",
+      "alternative_questions": [
+        "Do you have a DMS product?",
+        "Can you help organize digital records?"
+      ],
+      "answer": "Our Document Management System organizes and manages digital records securely with advanced search and retrieval for faster access and better compliance.",
+      "source": "https://www.abhimo.com/products.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-021",
+      "category": "products",
+      "question": "What is the Synthetic Monitoring System?",
+      "alternative_questions": [
+        "Do you offer proactive system monitoring software?"
+      ],
+      "answer": "Our Synthetic Monitoring System monitors system performance and detects issues proactively with intelligent alerting before they impact business operations.",
+      "source": "https://www.abhimo.com/products.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-022",
+      "category": "products",
+      "question": "What is the Circular Management System?",
+      "alternative_questions": [
+        "How do banks distribute internal circulars with Abhimo?"
+      ],
+      "answer": "Our Circular Management System streamlines internal circular creation and distribution within organizations for faster, paperless communication.",
+      "source": "https://www.abhimo.com/products.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-023",
+      "category": "products",
+      "question": "Do you offer HR or Online Exam software?",
+      "alternative_questions": [
+        "Tell me about your HRMS.",
+        "Do you have an online examination platform?"
+      ],
+      "answer": "Yes. Our Human Resource Management System automates HR functions, payroll, and employee management, and our Online Exam Software System helps institutions conduct, manage, and evaluate exams digitally. We also offer a Content Management System for multi-channel digital publishing.",
+      "source": "https://www.abhimo.com/products.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-024",
+      "category": "products",
+      "question": "What are the main benefits of using Abhimo software products?",
+      "alternative_questions": [
+        "Why choose Abhimo Technologies?",
+        "What sets your products apart?"
+      ],
+      "answer": "Our products are built with enterprise-grade security, scalable architecture, and smart automation. Key benefits highlighted include improved operational efficiency, reduced manual work, better data organization, real-time monitoring, secure information handling, and increased productivity.",
+      "source": "https://www.abhimo.com/products.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-025",
+      "category": "services",
+      "question": "What data management services do you provide?",
+      "alternative_questions": [
+        "Do you offer data migration or document scanning?",
+        "Can you handle back-office data entry?"
+      ],
+      "answer": "Our data management services include data entry operators, data extraction, data migration, and document scanning services.",
+      "source": "https://www.abhimo.com/services.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-026",
+      "category": "services",
+      "question": "Do you provide custom software development and cloud services?",
+      "alternative_questions": [
+        "Can you build custom web applications?",
+        "Do you offer IT consulting and outsourcing?"
+      ],
+      "answer": "Yes. We provide custom software development, responsive web development, secure and scalable cloud services, cybersecurity-focused IT solutions, IT consulting, and outsourcing services tailored to business needs.",
+      "source": "https://www.abhimo.com/",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-027",
+      "category": "sales",
+      "question": "How much do your software products cost?",
+      "alternative_questions": [
+        "What is the pricing for Fixed Assets Management System?",
+        "Is it a subscription or one-time license?",
+        "Can you give me a quote?"
+      ],
+      "answer": "Pricing and licensing terms aren't published publicly, as they depend on your organization's requirements. I'd be glad to have our team prepare a quote—you can contact them at support@abhimo.com or +91 78297 38999.",
+      "source": "unverified",
+      "verification_status": "unverified"
+    },
+    {
+      "id": "faq-028",
+      "category": "sales",
+      "question": "How can I request a product demonstration?",
+      "alternative_questions": [
+        "Can I book a demo?",
+        "How do I schedule a walkthrough of your software?",
+        "I want a demo of your Fixed Asset Management System."
+      ],
+      "answer": "You can request a demo by emailing support@abhimo.com, calling +91 78297 38999, or submitting the enquiry form on www.abhimo.com/contact.html. Our contact page notes that the team replies within 24 hours. I cannot schedule a demo directly myself, so please use one of those channels or let me know if you'd like information on what to include.",
+      "source": "https://www.abhimo.com/contact.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-029",
+      "category": "sales",
+      "question": "How long does implementation or onboarding take?",
+      "alternative_questions": [
+        "What is the typical rollout timeline?",
+        "How quickly can we go live?"
+      ],
+      "answer": "Implementation timelines depend on scope and are not publicly listed. I'd be glad to connect you with our team at support@abhimo.com or +91 78297 38999 for an accurate schedule.",
+      "source": "unverified",
+      "verification_status": "unverified"
+    },
+    {
+      "id": "faq-030",
+      "category": "sales",
+      "question": "Do you have a dedicated sales email or phone number?",
+      "alternative_questions": [
+        "Who should I contact for sales enquiries?",
+        "How do I reach the sales department?"
+      ],
+      "answer": "A separate sales contact is not listed publicly. All enquiries can be sent through support@abhimo.com, +91 78297 38999, or the contact form on our website, and the team will route your request accordingly.",
+      "source": "https://www.abhimo.com/contact.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-031",
+      "category": "technical",
+      "question": "Can your software be deployed on-premises or on the cloud?",
+      "alternative_questions": [
+        "Do you offer SaaS hosting?",
+        "Can we install it on our bank's own servers?"
+      ],
+      "answer": "I don't have verified details on deployment options for each specific product. Our technical team can confirm cloud versus on-premises availability at support@abhimo.com or +91 78297 38999.",
+      "source": "unverified",
+      "verification_status": "unverified"
+    },
+    {
+      "id": "faq-032",
+      "category": "technical",
+      "question": "Can your software integrate with our existing core banking system or ERP?",
+      "alternative_questions": [
+        "Do you provide APIs?",
+        "Does it integrate with accounting software?"
+      ],
+      "answer": "I don't have verified integration or API specifications published for individual products. Please reach out to our team at support@abhimo.com or +91 78297 38999 to discuss your integration requirements.",
+      "source": "unverified",
+      "verification_status": "unverified"
+    },
+    {
+      "id": "faq-033",
+      "category": "technical",
+      "question": "What security certifications does Abhimo Technologies hold?",
+      "alternative_questions": [
+        "Are you ISO 27001 or SOC 2 certified?",
+        "Have your products passed VAPT audits?"
+      ],
+      "answer": "Our website highlights enterprise-grade security across our products, but specific certification names such as ISO 27001 or SOC 2 are not publicly listed. I recommend confirming directly with our team at support@abhimo.com or +91 78297 38999.",
+      "source": "unverified",
+      "verification_status": "unverified"
+    },
+    {
+      "id": "faq-034",
+      "category": "support",
+      "question": "How do I contact technical support?",
+      "alternative_questions": [
+        "I need help with my Abhimo software.",
+        "What is the support phone number and email?",
+        "How do I report a technical issue?"
+      ],
+      "answer": "You can reach Abhimo technical support by emailing support@abhimo.com or calling +91 78297 38999. Please do not share passwords, OTPs, or confidential banking details on this call.",
+      "source": "https://www.abhimo.com/contact.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-035",
+      "category": "support",
+      "question": "What kind of customer and technical support do you provide?",
+      "alternative_questions": [
+        "Do you offer 24/7 support?",
+        "What is included in your IT support service?"
+      ],
+      "answer": "Abhimo Technologies advertises 24/7 customer and technical support, including 24x7 technical support, 24x7 application support, customer service, network monitoring, and ongoing maintenance.",
+      "source": "https://www.abhimo.com/services.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-036",
+      "category": "support",
+      "question": "What are your support SLA response times and AMC terms?",
+      "alternative_questions": [
+        "How quickly do you fix critical bugs?",
+        "Do you have an Annual Maintenance Contract?"
+      ],
+      "answer": "Formal SLA response times and Annual Maintenance Contract terms are not publicly listed. Our team at support@abhimo.com or +91 78297 38999 can share the exact support terms for your agreement.",
+      "source": "unverified",
+      "verification_status": "unverified"
+    },
+    {
+      "id": "faq-037",
+      "category": "support",
+      "question": "What is the typical response time for contact form enquiries?",
+      "alternative_questions": [
+        "How long until someone calls me back after submitting the website form?"
+      ],
+      "answer": "Our official Contact page states that the team gets back within 24 hours after receiving a contact form submission.",
+      "source": "https://www.abhimo.com/contact.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-038",
+      "category": "contact",
+      "question": "What are your regular office working hours?",
+      "alternative_questions": [
+        "When is your Mangaluru office open?",
+        "Can I visit your office today?"
+      ],
+      "answer": "Our general office working hours are not published on the website, although technical and customer support are advertised as 24/7. Please call +91 78297 38999 or email support@abhimo.com to confirm before visiting.",
+      "source": "unverified",
+      "verification_status": "unverified"
+    },
+    {
+      "id": "faq-039",
+      "category": "internships",
+      "question": "Do you offer internships for students?",
+      "alternative_questions": [
+        "How can students apply for an internship at Abhimo?",
+        "What internship domains are available?"
+      ],
+      "answer": "Yes. We offer internships for B.Tech, BCA, MCA, MBA, and diploma students in domains including Web Development, AI/ML, Cloud Computing, Data Science, Business Analytics, and Cybersecurity, with live project exposure and mentorship.",
+      "source": "https://www.abhimo.com/",
+      "verification_status": "verified"
+    },
+    {
+      "id": "faq-040",
+      "category": "internships",
+      "question": "Do interns receive a certificate and placement assistance?",
+      "alternative_questions": [
+        "Will I get a completion certificate after my internship?",
+        "Does Abhimo help with placements?"
+      ],
+      "answer": "Yes. Upon successful completion of the internship and project work, interns receive an official completion certificate and a performance-based letter of recommendation. We also provide career guidance, resume-building sessions, and placement assistance.",
+      "source": "https://www.abhimo.com/",
+      "verification_status": "verified"
+    }
+  ]
+}

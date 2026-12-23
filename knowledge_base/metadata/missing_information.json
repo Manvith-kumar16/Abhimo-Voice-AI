@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "last_updated": "2026-12-22",
+  "items": [
+    {
+      "id": "missing-001",
+      "topic": "Banking Inventory Management Product Details",
+      "category": "products",
+      "status": "requires_confirmation",
+      "details": "The project scope focuses on inventory and fixed asset management for banks and financial institutions, but products.html lists 'Fixed Assets Management System' and 'IT Asset Management System' without a separate product named 'Inventory Management System for Banks' (inventory is explicitly referenced under Cashew Industry Software). Confirm official product name, modules, and features."
+    },
+    {
+      "id": "missing-002",
+      "topic": "Detailed Fixed Assets Management System (FAMS) Specifications",
+      "category": "products",
+      "status": "unverified",
+      "details": "Depreciation methods (SLM/WDV, Companies Act/RBI compliance), barcode/QR/RFID tagging, physical verification workflows, branch transfers, AMC tracking, and ERP/core banking integration capabilities are not published."
+    },
+    {
+      "id": "missing-003",
+      "topic": "Pricing, Licensing & AMC Terms",
+      "category": "sales",
+      "status": "unverified",
+      "details": "Product pricing, subscription vs. perpetual licensing, per-branch/per-user pricing, implementation fees, and Annual Maintenance Contract (AMC) terms are not publicly listed."
+    },
+    {
+      "id": "missing-004",
+      "topic": "Deployment Models & Technical Requirements",
+      "category": "technical",
+      "status": "unverified",
+      "details": "Whether solutions support on-premises, private cloud, or SaaS deployment, supported databases/OS/browsers, API integrations, and mobile app availability are not documented publicly."
+    },
+    {
+      "id": "missing-005",
+      "topic": "Security Certifications & Regulatory Compliance",
+      "category": "compliance",
+      "status": "unverified",
+      "details": "Specific certifications or standards (e.g., ISO 27001, SOC 2, VAPT audit status, RBI IT guidelines alignment) are not published on the website."
+    },
+    {
+      "id": "missing-006",
+      "topic": "Full Registered & Office Street Address",
+      "category": "contact",
+      "status": "requires_confirmation",
+      "details": "Official contact.html lists only 'Mangaluru, Karnataka, India'. Third-party directories list a Thokkottu, Ullal, Mangaluru – 575020 address; obtain direct company confirmation before quoting the full street address."
+    },
+    {
+      "id": "missing-007",
+      "topic": "Office Working Hours",
+      "category": "contact",
+      "status": "unverified",
+      "details": "General office/business hours and visitor appointment hours are not published (only 24/7 technical and customer support is mentioned)."
+    },
+    {
+      "id": "missing-008",
+      "topic": "Dedicated Sales Contact & Demo Booking Workflow",
+      "category": "sales",
+      "status": "unverified",
+      "details": "No separate sales email, phone number, online demo scheduling link, typical demo duration, or implementation timeline is published."
+    },
+    {
+      "id": "missing-009",
+      "topic": "Support SLAs, Ticketing Portal & Escalation Matrix",
+      "category": "support",
+      "status": "unverified",
+      "details": "Formal SLA response/resolution times by severity, ticketing portal URL, escalation contacts, and whether 24/7 support is included in all contracts are not published."
+    },
+    {
+      "id": "missing-010",
+      "topic": "Founding / Incorporation Year Phrasing",
+      "category": "company",
+      "status": "requires_confirmation",
+      "details": "Official about.html states 'Building Excellence Since 2019', while public third-party corporate registry summaries indicate incorporation in June 2020. Confirm the preferred official statement."
+    },
+    {
+      "id": "missing-011",
+      "topic": "Consistent Company Statistics Across Website Pages",
+      "category": "company",
+      "status": "requires_confirmation",
+      "details": "Published website pages show varying figures (e.g., Projects: 10+ / 20+ / 25+; Clients: 8+ / 12+; Years: 7+ / 10+ years of trust). Confirm the single current authoritative set of metrics."
+    },
+    {
+      "id": "missing-012",
+      "topic": "LinkedIn Official Page Contents",
+      "category": "social",
+      "status": "restricted",
+      "details": "Official LinkedIn URL was confirmed from the company website footer, but LinkedIn restricts automated unauthenticated page inspection."
+    }
+  ]
+}

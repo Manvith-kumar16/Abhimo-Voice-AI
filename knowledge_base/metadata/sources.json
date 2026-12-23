@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "last_updated": "2026-12-22",
+  "sources": [
+    {
+      "id": "src-home",
+      "title": "Abhimo Technologies — Official Homepage",
+      "url": "https://www.abhimo.com/",
+      "type": "official_website",
+      "retrieved_date": "2026-12-22",
+      "access_status": "accessible",
+      "notes": "Company intro, mission/vision, industries, 9 products overview, services overview, internships, and basic internship FAQs."
+    },
+    {
+      "id": "src-about",
+      "title": "Abhimo Technologies — About Us",
+      "url": "https://www.abhimo.com/about.html",
+      "type": "official_website",
+      "retrieved_date": "2026-12-22",
+      "access_status": "accessible",
+      "notes": "Company identity, core values, timeline (2019–2026), and founder/MD Naveen Nayak."
+    },
+    {
+      "id": "src-products",
+      "title": "Abhimo Technologies — Products",
+      "url": "https://www.abhimo.com/products.html",
+      "type": "official_website",
+      "retrieved_date": "2026-12-22",
+      "access_status": "accessible",
+      "notes": "Descriptions of 9 published software products including Fixed Assets Management System and IT Asset Management System, plus business benefits."
+    },
+    {
+      "id": "src-services",
+      "title": "Abhimo Technologies — Services",
+      "url": "https://www.abhimo.com/services.html",
+      "type": "official_website",
+      "retrieved_date": "2026-12-22",
+      "access_status": "accessible",
+      "notes": "24/7 customer/technical/application support, network monitoring, data management, and delivery principles."
+    },
+    {
+      "id": "src-contact",
+      "title": "Abhimo Technologies — Contact Us",
+      "url": "https://www.abhimo.com/contact.html",
+      "type": "official_website",
+      "retrieved_date": "2026-12-22",
+      "access_status": "accessible",
+      "notes": "Official email (support@abhimo.com), phone (+91 78297 38999), city (Mangaluru, Karnataka, India), contact form fields, and 24-hour reply message."
+    },
+    {
+      "id": "src-clients",
+      "title": "Abhimo Technologies — Our Clients",
+      "url": "https://www.abhimo.com/client.html",
+      "type": "official_website",
+      "retrieved_date": "2026-12-22",
+      "access_status": "accessible",
+      "notes": "Publicly listed client organizations across banking, IT, agriculture/food, government, non-profit, and education."
+    },
+    {
+      "id": "src-components",
+      "title": "Abhimo Technologies — Official Shared Footer Links",
+      "url": "https://www.abhimo.com/components.js",
+      "type": "official_website",
+      "retrieved_date": "2026-12-22",
+      "access_status": "accessible",
+      "notes": "Official public social media URLs (LinkedIn, Facebook, Instagram, X) and public navigation links."
+    },
+    {
+      "id": "src-linkedin",
+      "title": "Abhimo Technologies Private Limited — Official LinkedIn Page",
+      "url": "https://www.linkedin.com/company/abhimo-technologies-private-limited/",
+      "type": "official_social",
+      "retrieved_date": "2026-12-22",
+      "access_status": "restricted",
+      "notes": "URL confirmed from official website footer; full automated page inspection blocked by LinkedIn access controls. Verified company details were not scraped from LinkedIn."
+    }
+  ]
+}
